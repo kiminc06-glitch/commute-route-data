@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "checkedAtKST": "2026. 11. 29. 16:36:32",
+  "checkedAtKST": "2026. 11. 29. 16:36:35",
   "origin": {
     "name": "권광로123번길 46",
     "longitude": 127.0282599,
@@ -15,11 +15,11 @@
     "traoptimal": {
       "label": "실시간 최적경로",
       "distanceKm": 27.9,
-      "durationMin": 35.5,
+      "durationMin": 35.7,
       "tollFare": 1800,
       "taxiFare": 28000,
       "fuelPrice": 3694,
-      "departureTime": "2026-11-29T16:36:31",
+      "departureTime": "2026-11-29T16:36:33",
       "sections": [
         {
           "name": "창룡대로",
@@ -40,7 +40,7 @@
           "distanceKm": 1.7,
           "congestionCode": 1,
           "congestion": "원활",
-          "speedKmh": 68
+          "speedKmh": 67
         }
       ]
     },
@@ -51,7 +51,7 @@
       "tollFare": 1800,
       "taxiFare": 28000,
       "fuelPrice": 3694,
-      "departureTime": "2026-11-29T16:36:31",
+      "departureTime": "2026-11-29T16:36:34",
       "sections": [
         {
           "name": "창룡대로",
@@ -83,7 +83,7 @@
       "tollFare": 0,
       "taxiFare": 24820,
       "fuelPrice": 3096,
-      "departureTime": "2026-11-29T16:36:32",
+      "departureTime": "2026-11-29T16:36:34",
       "sections": [
         {
           "name": "동수원로",
